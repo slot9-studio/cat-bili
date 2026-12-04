@@ -1,0 +1,11 @@
+{
+  "cat-bili-dock-queue": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python scripts/hook_queue.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

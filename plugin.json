@@ -1,0 +1,15 @@
+{
+  "name": "cat-bili",
+  "displayName": "Cat Bili · B站快筛与多模态助手",
+  "version": "1.3.0",
+  "description": "Fast tiered Bilibili video inspection & multi-modal MCP plugin — curated 10-video watch SOP with dedupe, one-shot digest + Markdown notes, visual PPT/code keyframe picker, favorite aliases & audit, maimai-style N-axis UP radar (open-ended fitted score + rainbow EX tier), multi-P series search, plus Twilight Studio native MCP App & desktop floating dock.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 bili_digest 一键速读这个 B站视频，并保存一份带时间锚点的 Markdown 笔记",
+    "用 bili_up_report 给这位 UP 主画一张 maimai 风格多维谱面雷达，并分析 TA 的创作风格",
+    "打开 Cat Bili 控制台（或弹出桌面悬浮窗）让我点按钮派活"
+  ],
+  "author": {
+    "name": "SlotNine Lab"
+  }
+}

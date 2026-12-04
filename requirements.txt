@@ -1,0 +1,6 @@
+bilibili-api-python>=17.4.1,<18
+mcp>=1.0.0,<2
+aiohttp>=3.9.0
+qrcode[pil]>=8.0
+Pillow>=9.0
+imageio-ffmpeg>=0.5

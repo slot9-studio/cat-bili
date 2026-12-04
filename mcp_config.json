@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cat-bili": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/server.py"
+      ],
+      "env": {
+        "CAT_BILI_HOME": "${PLUGIN_DATA}",
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}
